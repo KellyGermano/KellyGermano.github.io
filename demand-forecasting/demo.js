@@ -25,9 +25,9 @@ function renderChart(predictions) {
         : left + index / (predictions.length - 1) * (right - left);
     const y = (value) => bottom - (value - min) / (max - min) * (bottom - top);
 
-    ctx.font = '12px system-ui';
-    ctx.fillStyle = '#cbd5e1';
-    ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+    ctx.font = '13px Inter, system-ui';
+    ctx.fillStyle = '#59615d';
+    ctx.strokeStyle = '#dde1de';
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     for (let tick = 0; tick <= 4; tick++) {
@@ -39,8 +39,8 @@ function renderChart(predictions) {
         ctx.stroke();
     }
 
-    ctx.strokeStyle = '#a5b4fc';
-    ctx.fillStyle = '#a5b4fc';
+    ctx.strokeStyle = '#1c5d45';
+    ctx.fillStyle = '#1c5d45';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
     predictions.forEach((value, index) => {
@@ -54,7 +54,7 @@ function renderChart(predictions) {
         ctx.fill();
     });
 
-    ctx.fillStyle = '#cbd5e1';
+    ctx.fillStyle = '#59615d';
     ctx.textAlign = 'center';
     ctx.fillText('Día 1', left, bottom + 21);
     if (predictions.length > 1) {

@@ -1,16 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kellygermano.com/</loc></url>
-  <url><loc>https://kellygermano.com/en/</loc></url>
-  <url><loc>https://kellygermano.com/pt/</loc></url>
-  <url><loc>https://kellygermano.com/proyectos/</loc></url>
-  <url><loc>https://kellygermano.com/en/projects/</loc></url>
-  <url><loc>https://kellygermano.com/pt/projetos/</loc></url>
-  <url><loc>https://kellygermano.com/sobre-mi/</loc></url>
-  <url><loc>https://kellygermano.com/en/about/</loc></url>
-  <url><loc>https://kellygermano.com/pt/sobre-mim/</loc></url>
   <url><loc>https://kellygermano.com/cv/</loc></url>
+  <url><loc>https://kellygermano.com/en/</loc></url>
   <url><loc>https://kellygermano.com/en/cv/</loc></url>
+  <url><loc>https://kellygermano.com/pt/</loc></url>
   <url><loc>https://kellygermano.com/pt/cv/</loc></url>
   <url><loc>https://kellygermano.com/privacidad/</loc></url>
   <url><loc>https://kellygermano.com/en/privacy/</loc></url>
