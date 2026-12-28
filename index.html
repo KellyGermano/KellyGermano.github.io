@@ -69,6 +69,7 @@
         <ul>
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="/cv/">CV</a></li>
           <li><a href="#experiencia">Experiencia</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
@@ -79,7 +80,7 @@
 
   <main>
     <!-- Hero Section -->
-    <section id="inicio" class="hero-section">
+    <span id="top"></span><section id="inicio" class="hero-section">
       <!-- Background Glow Effect -->
       <div class="hero-bg-glow">
       </div>
@@ -101,7 +102,7 @@
             </p>
             <div class="hero-actions">
               <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
-              <a href="cv/Kelly_Germano_CV.pdf" target="_blank" rel="noopener noreferrer"
+              <a href="/cv/kelly-santos-cv.pdf" target="_blank" rel="noopener noreferrer"
                 class="btn btn-outline">Descargar CV</a>
             </div>
           </div>
@@ -119,7 +120,7 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="proyectos">
+    <span id="projects"></span><section id="proyectos">
       <div class="container">
         <div class="section-header">
           <h2 class="text-gradient section-title">Proyectos
@@ -262,11 +263,44 @@
         </div>
 
         </div>
+<h3 class="section-title">Software y automatización</h3>
+<div class="project-grid">
+<article class="project-card theme-blue" id="project-it-conecta-box">
+      <span class="project-badge">SaaS y automatización</span>
+      <h4 class="project-title">IT Conecta Box</h4>
+      <p class="project-desc">Plataforma multiempresa que conecta leads, propuestas, contratos, proyectos y facturación.</p>
+      <a class="project-link" href="/proyectos/#project-it-conecta-box">Ver caso</a>
+    </article>
+<article class="project-card theme-blue" id="project-gestion-de-turnos">
+      <span class="project-badge">Software para logística</span>
+      <h4 class="project-title">Gestión de turnos</h4>
+      <p class="project-desc">Planificación de turnos, registro de jornadas e incidencias en un mismo sistema.</p>
+      <a class="project-link" href="/proyectos/#project-gestion-de-turnos">Ver caso</a>
+    </article>
+<article class="project-card theme-blue" id="project-encobox">
+      <span class="project-badge">Logística de última milla</span>
+      <h4 class="project-title">Encobox</h4>
+      <p class="project-desc">Web pública y flujos internos para la operación de un servicio de reparto de última milla.</p>
+      <a class="project-link" href="/proyectos/#project-encobox">Ver caso</a>
+    </article>
+<article class="project-card theme-blue" id="project-mi-casa">
+      <span class="project-badge">Producto web</span>
+      <h4 class="project-title">Mi Casa</h4>
+      <p class="project-desc">Web de restauración con reservas, carta dinámica y SEO técnico.</p>
+      <a class="project-link" href="/proyectos/#project-mi-casa">Ver caso</a>
+    </article>
+<article class="project-card theme-blue" id="project-it-conecta">
+      <span class="project-badge">Servicios tecnológicos</span>
+      <h4 class="project-title">IT Conecta</h4>
+      <p class="project-desc">Web modular de servicios tecnológicos y automatización con soporte en cuatro idiomas.</p>
+      <a class="project-link" href="/proyectos/#project-it-conecta">Ver caso</a>
+    </article>
+</div><p><a class="btn btn-outline" href="/proyectos/">Todos los casos de software</a></p>
       </div>
     </section>
 
     <!-- Experience Section -->
-    <section id="experiencia" class="section-secondary">
+    <span id="process"></span><section id="experiencia" class="section-secondary">
       <div class="container">
         <div class="experience-grid">
           <div>
@@ -274,7 +308,7 @@
               Profesional</h2>
             <p class="experience-desc">Mi trayectoria aportando valor en empresas
               tecnológicas y de logística.</p>
-            <a href="cv/Kelly_Germano_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
+            <a href="/cv/kelly-santos-cv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
               style="font-size: 0.9rem;">Descargar CV Completo</a>
           </div>
 
@@ -298,7 +332,7 @@
 
     <!-- About/Skills Section Compact -->
     <!-- About/Skills Section Compact -->
-    <section id="sobre-mi">
+    <span id="stack"></span><section id="sobre-mi">
       <div class="container">
         <div class="tech-container">
           <h2 class="tech-title">Stack Tecnológico</h2>
@@ -389,7 +423,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contacto">
+    <span id="contact"></span><section id="contacto">
       <div class="container contact-container">
         <h2 class="text-gradient contact-title">Hablemos.</h2>
         <p class="contact-desc">
@@ -406,6 +440,7 @@
   </main>
 
   <footer>
+    <p><a href="/sobre-mi/">Sobre mí</a> · <a href="/en/" hreflang="en">English</a> · <a href="/pt/" hreflang="pt">Português</a></p>
     <div class="container">
       <p>&copy; <span id="year"></span> Kelly Germano. Diseñado y Desarrollado.</p>
     </div>
@@ -505,85 +540,17 @@
     <div class="modal-overlay theme-green" id="modal-mlops">
       <div class="modal-content glass">
         <button class="close-modal" aria-label="Cerrar modal">&times;</button>
-        
         <header class="modal-header">
-          <h2 class="modal-title">Sistema de Predicción de Demanda</h2>
-          <span class="project-badge">ML / MLOps</span>
+          <h2 class="modal-title">Demand Forecasting</h2>
+          <span class="project-badge">Python · scikit-learn · FastAPI</span>
         </header>
-
         <section class="modal-section">
-          <h3>El Problema</h3>
-          <p>La variabilidad en la demanda de pedidos dificulta la planificación logística, generando sobrecostes operativos y retrasos en entregas.</p>
+          <h3>El proyecto</h3>
+          <p>Entrené un Random Forest con una serie de demanda sintética y publiqué el modelo como API con FastAPI. La demo permite explorar un pronóstico de 1 a 90 días y consultar cómo se generaron los datos.</p>
         </section>
-
-        <section class="modal-section">
-          <h3>Mi Solución</h3>
-          <p><!-- TODO: Añadir descripción en primera persona -->[Añadir descripción en primera persona]</p>
-        </section>
-
-        <section class="modal-section">
-          <h3>Stack Técnico</h3>
-
-          <div class="stack-group">
-            <span class="group-label">ML & EXPERIMENTACIÓN</span>
-            <div class="tech-grid">
-              <div class="tech-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h3"></path><path d="M12 15h7a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3"></path><path d="M8 9V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4"></path></svg>
-                <span>Python</span>
-              </div>
-              <div class="tech-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path><path d="M22 12A10 10 0 0 0 12 2v10z"></path></svg>
-                <span>Scikit-learn</span>
-              </div>
-              <div class="tech-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-                <span>MLflow</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <span class="group-label">MLOPS & INFRA</span>
-            <div class="tech-grid">
-              <div class="tech-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
-                <span>Docker</span>
-              </div>
-              <div class="tech-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                <span>GitHub Actions</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="modal-section">
-          <h3>Resultados & Métricas</h3>
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <span class="metric-value">[Métrica 1]</span>
-              <span class="metric-label">[Añadir métrica real]</span>
-            </div>
-            <div class="metric-card">
-              <span class="metric-value">[Métrica 2]</span>
-              <span class="metric-label">[Añadir métrica real]</span>
-            </div>
-          </div>
-        </section>
-
-        <section class="modal-section">
-          <h3>Imagen del Proyecto</h3>
-          <div class="project-visual-placeholder">
-            <!-- TODO: [Añadir captura o GIF aquí] -->
-            <span>[Imagen/GIF del proyecto - Placeholder]</span>
-          </div>
-        </section>
-
         <footer class="modal-footer">
-          <!-- TODO: Actualizar link de GitHub -->
-          <a href="#" class="btn btn-outline">Ver en GitHub</a>
-          <!-- TODO: Actualizar link de Demo -->
-          <a href="#" class="btn btn-primary">Ver Demo</a>
+          <a href="https://github.com/KellyGermano/demand-forecasting" class="btn btn-outline">Ver en GitHub</a>
+          <a href="/demand-forecasting/" class="btn btn-primary">Probar la demo</a>
         </footer>
       </div>
     </div>

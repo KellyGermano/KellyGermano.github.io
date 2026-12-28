@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Modal System
-    const cards = document.querySelectorAll('.project-card');
+    const cards = document.querySelectorAll('.project-card[data-modal-target]');
     const modals = document.querySelectorAll('.modal-overlay');
     const closeButtons = document.querySelectorAll('.close-modal');
 
